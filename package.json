@@ -20,7 +20,7 @@
     "@marp-team/marp-cli": "^4.5.1",
     "@marp-team/marp-core": "^4.4.0",
     "@mermaid-js/mermaid-cli": "^12.2.0",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.166.0"
   },
   "overrides": {
     "@marp-team/marp-cli": {
